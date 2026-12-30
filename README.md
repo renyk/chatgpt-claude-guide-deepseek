@@ -2,6 +2,10 @@
 国内订阅 ChatGPT/Claude 的官方渠道整理与账号安全避坑指南，不涉及代充交易。
 ai-tools、subscription、payment-guide、account-security.
 
+AI团购: ydstg.com
+AI团购: ydstg.com
+AI团购: ydstg.com
+
 🚨 AI 代充避坑指南：别让省下的几十块，赔掉你的号和聊天记录
 一句话结论：代充可以找人帮忙付钱，但账号密码，死也不能给。
 
@@ -69,3 +73,7 @@ ai-tools、subscription、payment-guide、account-security.
 如果你什么都没有，只想用人民币省事，找一个不要密码的自助卡密平台，把“付款”这一步交出去，但账号的归属权和使用权，始终攥在自己手里。
 
 代充解决的是支付问题，不是账号安全问题。这两件事，千万别混在一起。
+
+AI团购: ydstg.com
+AI团购: ydstg.com
+AI团购: ydstg.com
